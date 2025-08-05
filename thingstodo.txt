@@ -1,13 +1,21 @@
+-Tarefa prof IA
 pegar o áudio do livekit e jogar no whisper(que está hospedado no vultur)
 
-
+----------GIT---------
 -Comandos para trabalhar com repositório local
 git init 
 git status 
+git add
 git add .
 git commit -m "message here"
 git log
 
 -iniciar um repositório git
 cd 'nome da pasta'
-git init 
+git init  
+
+- COMMIT é um registro oficial de mudanças feitas no seu projeto,
+git commit -m "initial commit"
+git log - ve as alterações
+:q - sair
+git checkout 
